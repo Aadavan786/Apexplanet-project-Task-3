@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Web App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🚀 Advanced Web App</h1>
+</header>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <a href="#">Home</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#carousel">Gallery</a>
+    <a href="#api">API</a>
+</nav>
+
+<div class="container">
+
+    <!-- QUIZ -->
+    <section id="quiz" class="card">
+        <h2>🎯 Quick Quiz</h2>
+        <p id="question">Question will appear here</p>
+
+        <div id="answers"></div>
+        <button onclick="nextQuestion()">Next</button>
+    </section>
+
+    <!-- CAROUSEL -->
+    <section id="carousel" class="card">
+        <h2>🖼️ Image Carousel</h2>
+
+        <img id="carouselImage" src="https://via.placeholder.com/300">
+
+        <div class="carousel-buttons">
+            <button onclick="prevImage()">Prev</button>
+            <button onclick="nextImage()">Next</button>
+        </div>
+    </section>
+
+    <!-- API -->
+    <section id="api" class="card">
+        <h2>😂 Random Joke</h2>
+
+        <p id="joke">Click button to load joke</p>
+        <button onclick="getJoke()">Get Joke</button>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+                          </html>
